@@ -118,6 +118,8 @@
 html {
     min-height: 100%;
     background-color: var(--background-primary);
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--space-20);
 }
 
 body {

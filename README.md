@@ -77,6 +77,10 @@ The primitives in `components/ui` use the global design tokens:
 The existing focus-visible and reduced-motion global styles apply to these
 components. `next/link` handles the configured base path for internal routes.
 
+The site header links to `#work`, `#studio`, `#services`, and `#contact`;
+those section IDs will be supplied by future landing-page milestones. Its
+mobile menu is a non-modal disclosure, so it does not lock page scrolling.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
