@@ -59,6 +59,28 @@ image optimization API. Ensure any future routes and data are statically
 renderable. In repository settings, configure GitHub Pages to deploy from
 GitHub Actions.
 
+## Shared UI
+
+The primitives in `components/ui` use the global design tokens:
+
+- `Container`: centered wrapper with `width="wide"`, `"content"` (default), or
+  `"prose"`.
+- `Section`: semantic section with `background="primary"` (default) or
+  `"secondary"` and a matching `container` width. Set `container={false}` to
+  provide your own layout. Give sections an accessible name when appropriate.
+- `Button`: `variant="primary"` (default) or `"secondary"`; renders a native
+  button by default, or a Next.js link when `href` is provided. Use `disabled`
+  only for native buttons.
+- `TextLink`: Next.js link with `variant="inline"` (default) or
+  `"navigation"`. Use it for internal routes, page anchors, or external URLs.
+
+The existing focus-visible and reduced-motion global styles apply to these
+components. `next/link` handles the configured base path for internal routes.
+
+The site header links to `#work`, `#studio`, `#services`, and `#contact`;
+those section IDs will be supplied by future landing-page milestones. Its
+mobile menu is a non-modal disclosure, so it does not lock page scrolling.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

@@ -118,6 +118,8 @@
 html {
     min-height: 100%;
     background-color: var(--background-primary);
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--space-20);
 }
 
 body {
@@ -155,10 +157,6 @@ h2 {
 
 h3 {
     font-size: var(--type-heading-3);
-}
-
-a {
-    color: inherit;
 }
 
 img {
